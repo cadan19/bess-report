@@ -780,7 +780,7 @@ function renderOutletHomePage(latest) {
           </tbody>
         </table>
       </div>
-      ${assets.length > INITIAL_ROWS ? `<div style="text-align:center;margin-top:16px;"><button id="toggleAllBtn" type="button" class="btn btn-outline">Toon alle ${assets.length} projecten</button></div>` : ""}
+      ${assets.length > INITIAL_ROWS ? `<div style="text-align:center;margin-top:16px;"><button id="toggleAllBtn" type="button" class="btn btn-outline">Show all ${assets.length} assets</button></div>` : ""}
     </div>
 
     <div class="card">
@@ -819,7 +819,7 @@ python3 firmpower_verify.py --url "${escHtml(API_BASE)}/api/v1/evidence.json?key
         if (cnt) cnt.textContent = String(shown);
         if (btn) {
           btn.style.display = filtering ? 'none' : 'inline-block';
-          btn.textContent = expanded ? 'Toon compact overzicht (25)' : 'Toon alle ${assets.length} projecten';
+          btn.textContent = expanded ? 'Show top 25' : 'Show all ${assets.length} assets';
         }
       }
       if (btn) btn.addEventListener('click', function(){ expanded = !expanded; apply(); });
