@@ -435,6 +435,7 @@ function renderShell({ title, description, canonicalPath, jsonLd, extraHead = ""
     renderAnchor(SITE_MODE === "hub" ? "/" : "https://firmpower.org/", "firmpower.org"),
     renderAnchor(SITE_MODE === "aipi" ? "/" : "https://aipowerindex.energy/", "aipowerindex.energy"),
     renderAnchor(SITE_MODE === "bess" ? "/" : "https://bess.report/", "bess.report"),
+    renderAnchor("https://gridqueue.org/", "gridqueue.org"),
   ].join(" &middot; ");
   return `<!DOCTYPE html>
 <html lang="en">
