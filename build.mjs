@@ -57,6 +57,7 @@ const SITE_CFG = {
       { label: "Map & Ledger", href: "#ledger" },
       { label: "FirmPower Hub", href: "https://firmpower.org/" },
       { label: "AI Power Index", href: "https://aipowerindex.energy/" },
+      { label: "GridQueue", href: "https://gridqueue.org/" },
       { label: "Inquiries & NDA", href: "#inquiry" },
       { label: "RSS Feed", href: "/feed.xml" },
       { label: "Verify Offline", href: "https://github.com/cadan19/firmpower-verify" },
